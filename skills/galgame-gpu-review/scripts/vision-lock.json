@@ -1,0 +1,99 @@
+{
+  "release": "https://github.com/ggml-org/llama.cpp/releases/download/b8500/llama-b8500-bin-win-vulkan-x64.zip",
+  "archive_sha256": "7504827944922c8cb417e7413e8b9dc83780956e002b995632148e2467645229",
+  "model": "https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct-GGUF/resolve/f982a07559d4a2f6c8744d840bf6fccab30eea96/",
+  "files": {
+    "b8500/ggml-base.dll": [
+      684544,
+      "381e26439f38b96c0276de763718190f896bd958c884bad6d66a61962ade2476"
+    ],
+    "b8500/ggml-cpu-alderlake.dll": [
+      1126400,
+      "facfac34e0d19b015a5fc325f96a71fa4772d0c556984d166ed00ec11515c5c6"
+    ],
+    "b8500/ggml-cpu-cannonlake.dll": [
+      1364480,
+      "dbd6f7a3f08b8750651aa29578612cfea02ad118a0b63d8b58b6f76fde9a2cfd"
+    ],
+    "b8500/ggml-cpu-cascadelake.dll": [
+      1350656,
+      "1f6d3a6a7140bdc593254fa751653f5a1618a7b61fb4da8bdedf56b3e6fcc04a"
+    ],
+    "b8500/ggml-cpu-cooperlake.dll": [
+      1351168,
+      "87c4f8b33006e3a4f0bbaad095832648c8bb1f4a03270b212e2dc3c96779422d"
+    ],
+    "b8500/ggml-cpu-haswell.dll": [
+      1130496,
+      "58e796476add97fc20e6726c1882d70dbf7e7589735126da823afaff7a69e13f"
+    ],
+    "b8500/ggml-cpu-icelake.dll": [
+      1357312,
+      "c162c665b95610883f8270c4a365041bee7292a7c39d6900dee15ea18a08b747"
+    ],
+    "b8500/ggml-cpu-ivybridge.dll": [
+      1024512,
+      "e1ff414fb32502d6337450d18f04f6797ad20c2a8408ce7133e235878f5ba7d8"
+    ],
+    "b8500/ggml-cpu-piledriver.dll": [
+      1026560,
+      "281d7874e397296b6813018144ec140ca65dc343afc32c268d8970cca052ba3a"
+    ],
+    "b8500/ggml-cpu-sandybridge.dll": [
+      1004544,
+      "e306ea3c8a2975a9979ec564d42fd8c21721dc4a2f25a533bd7232e6d98cfeed"
+    ],
+    "b8500/ggml-cpu-sapphirerapids.dll": [
+      1626112,
+      "df49cbf28106ad6809f13cbfabbea3ac08d64b9291b1b3c524c8357c0b50b4b7"
+    ],
+    "b8500/ggml-cpu-skylakex.dll": [
+      1357824,
+      "7be3b3fdbead625a8f54ffd08121a08ed10557cc4e8d786ef70db20694580ae3"
+    ],
+    "b8500/ggml-cpu-sse42.dll": [
+      844800,
+      "cc17a7f2f04bd509002a6a81a2cc2ad2514cfd211088192add3f0fdd641a534b"
+    ],
+    "b8500/ggml-cpu-x64.dll": [
+      837632,
+      "9111868b427bdd148bf4c0bf0ae36eb907ea84f9b90372dff961a139463fc1bc"
+    ],
+    "b8500/ggml-cpu-zen4.dll": [
+      1358336,
+      "7a80d1c7ac61180ef7c00984b7c3bfd0021b9758080080fb9d01fddaae8633f4"
+    ],
+    "b8500/ggml-vulkan.dll": [
+      56778752,
+      "e9c26c6113372b3f84c95e5d9896dc6b2d5d2825ff957f978023b40273e5a26f"
+    ],
+    "b8500/ggml.dll": [
+      96768,
+      "de464dbe12f3562bf14a229689edf5514b71f391fb92f57582f85615a3745ce8"
+    ],
+    "b8500/libomp140.x86_64.dll": [
+      634936,
+      "9ab1cb787e52b2a36133899c01c1db1f876067d1471cd224ead85f40a8152b99"
+    ],
+    "b8500/llama-server.exe": [
+      10430464,
+      "a973dd8cbb80be6ea8f642ec837af342962b81390cb578cdd451bbaeb66ea53a"
+    ],
+    "b8500/llama.dll": [
+      3050496,
+      "a95f1425800fba9a01e585c971459366d69f41f9311e3567ddc09fad5b46f00c"
+    ],
+    "b8500/mtmd.dll": [
+      897536,
+      "389a2f3969745fdcd63390cf89582df5d2eb65bb5d3a81f88a043d22bc77ce55"
+    ],
+    "Qwen3VL-8B-Instruct-Q4_K_M.gguf": [
+      5027784800,
+      "67d1659bfe71b89d50b45a4ad1a9e5b997e5bb16ce5da66a6a6167abd569e9e2"
+    ],
+    "mmproj-Qwen3VL-8B-Instruct-F16.gguf": [
+      1159029824,
+      "ca524100ebf825c9a870db1c580d03879e0da0ab2541697e2458e64891cf9d38"
+    ]
+  }
+}

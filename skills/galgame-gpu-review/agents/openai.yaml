@@ -1,0 +1,4 @@
+interface:
+  display_name: "移植画面复核 · 本地 GPU"
+  short_description: "配对核对游戏截图、查找错位和透明度差异，按需用本地视觉模型初筛"
+  default_prompt: "用 $galgame-gpu-review 核对原版与移植截图，优先复用本地结果，只返回异常简报和需要复核的编号。"
