@@ -2,7 +2,7 @@
 
 让 Codex 先看几行本机简报，需要时再打开具体帧。将有相同场景和进度的原版、移植版截图放在两棵同结构目录中，即可检查缺图、像素差、透明度变化和位置偏移。可选的本地视觉模型帮助排序，人工决定哪些差异需要进一步处理。
 
-**[Skill 入口](skills/galgame-gpu-review/SKILL.md)　·　[完整命令与清单格式](skills/galgame-gpu-review/references/usage.md)　·　[Godot 移植](https://github.com/keshi77Y/galgame-godot-port)　·　[Ren’Py 移植](https://github.com/keshi77Y/galgame-renpy-port)**
+**[Skill 入口](skills/galgame-gpu-review/SKILL.md)　·　[完整命令与清单格式](skills/galgame-gpu-review/references/usage.md)　·　[统一移植入口](https://github.com/keshi77Y/galgame-port)**
 
 ## 安装到 Codex
 
